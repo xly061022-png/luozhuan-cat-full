@@ -1,0 +1,35 @@
+.archive-card{display:block;transition:box-shadow .18s,border-color .18s}
+.archive-card:hover{border-color:#bc9360;box-shadow:0 4px 18px #58352219}
+.detail{margin-block:28px 56px}
+.detail-switch{display:inline-flex;gap:4px;padding:4px;margin-bottom:16px;border:1px solid var(--line);border-radius:11px;background:#fff4d7}
+.detail-switch button{border:0;border-radius:7px;padding:9px 15px;min-height:40px;background:transparent;color:var(--brown);font-weight:700}
+.detail-switch button[aria-pressed="true"]{background:var(--brown);color:#fff9ec}
+.cat-profile[hidden],#cat-daily-view[hidden]{display:none}
+.daily-heading{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:10px;margin-bottom:14px}
+.daily-heading h1{margin:0;font-size:clamp(24px,4vw,34px)}
+.daily-heading p{margin:5px 0 0;color:var(--muted)}
+.daily-stage{border-radius:15px;border:1px solid var(--line)}
+.profile-image.daily-stage>img{aspect-ratio:2.4;max-height:385px;object-fit:contain}
+@media(max-width:720px){.profile-image.daily-stage>img{aspect-ratio:1.55}}
+.cat-profile{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);overflow:hidden;border:1px solid var(--line);border-radius:18px;background:#fae9b5}
+.profile-image{position:relative;overflow:hidden;min-width:0;background:#ead8ac}
+.profile-image>img{width:100%;height:100%;aspect-ratio:4/3;object-fit:cover}
+.profile-copy{align-self:center;padding:24px;min-width:0}
+.profile-copy h1{margin:0;font-size:clamp(27px,4vw,42px);overflow-wrap:anywhere}
+.profile-copy p{white-space:pre-wrap;overflow-wrap:anywhere;line-height:1.65}
+.detail time{font-size:14px;color:var(--muted)}
+.danmaku-overlay{position:absolute;inset:0;overflow:hidden;pointer-events:none;container-type:inline-size}
+.danmaku-overlay span{position:absolute;left:100%;width:max-content;max-width:85%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;background:#382417d9;color:#fff7e0;padding:5px 11px;border-radius:15px;animation:danmaku-slide 9s linear both}
+@keyframes danmaku-slide{to{transform:translateX(calc(-100cqw - 100%))}}
+@media(prefers-reduced-motion:reduce){.danmaku-overlay{display:none}.archive-card{transition:none}}
+.detail-columns{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,1fr);gap:25px;margin-top:28px}
+.detail-form{padding:14px;margin:13px 0;background:#fff5d9;border:1px solid var(--line);border-radius:12px}
+.detail-form .button{justify-self:start}
+.daily-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+.messages{padding:0;list-style:none;margin:13px 0}
+.messages li{padding:9px 0;border-bottom:1px solid var(--line)}
+.messages p{margin:0 0 4px;overflow-wrap:anywhere;white-space:pre-wrap}
+.delete-button{margin-inline-start:8px}
+.delete-action{border:0;background:transparent;color:#8e3528;font-size:14px;text-decoration:underline;padding:9px;margin-inline-start:4px}
+@media(max-width:720px){.cat-profile,.detail-columns{grid-template-columns:1fr}.detail{margin-top:16px}.profile-copy{padding:16px}}
+@media(max-width:420px){.daily-grid{grid-template-columns:1fr}}
